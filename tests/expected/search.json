@@ -1,0 +1,135 @@
+{
+ "": {
+  "page_text": "Search results You didn’t search for anything!",
+  "results": []
+ },
+ "Reykjavik": {
+  "page_text": null,
+  "results": [
+   [
+    "Location:",
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ]
+  ]
+ },
+ "baking": {
+  "page_text": null,
+  "results": [
+   [
+    "Blog post:",
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ],
+   [
+    "Blog post:",
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Blog post:",
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ]
+  ]
+ },
+ "bread": {
+  "page_text": null,
+  "results": [
+   [
+    "Bread",
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Blog post:",
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "Blog post:",
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "iceland": {
+  "page_text": null,
+  "results": [
+   [
+    "Location:",
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Location:",
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Location:",
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Location:",
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Location:",
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Location:",
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "Blog post:",
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ]
+  ]
+ },
+ "sourdough": {
+  "page_text": null,
+  "results": [
+   [
+    "Blog post:",
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "yeast": {
+  "page_text": null,
+  "results": [
+   [
+    "Blog post:",
+    "Tracking Wild Yeast",
+    "/blog/wild-yeast/"
+   ]
+  ]
+ },
+ "zzzz": {
+  "page_text": "Search results No results found",
+  "results": []
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "footer_icons": [
+  "",
+  "fa fa-circle fa-stack-2x",
+  "fa fa-circle fa-stack-2x",
+  "fa fa-circle fa-stack-2x",
+  "fa fa-github fa-stack-1x fa-inverse",
+  "fa fa-link fa-stack-1x fa-inverse",
+  "fa fa-twitter fa-stack-1x fa-inverse"
+ ],
+ "h1": [
+  "Welcome to the Wagtail Bakery!"
+ ],
+ "menu": [
+  [
+   "Breads",
+   "/breads/"
+  ],
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ],
+  [
+   "Gallery",
+   "/gallery/"
+  ],
+  [
+   "Contact Us",
+   "/contact-us/"
+  ],
+  [
+   "About",
+   "/about/"
+  ]
+ ],
+ "scripts": [
+  "/static/js/bootstrap.min.js",
+  "/static/js/jquery-1.12.4.min.js"
+ ],
+ "title_tag": "Wagtail demo bakery Home",
+ "toggle": {
+  "aria-expanded": "false",
+  "data-target": "#main-navigation",
+  "data-toggle": "collapse"
+ },
+ "toggle_target_exists": true
+}

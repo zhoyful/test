@@ -1,0 +1,44 @@
+{
+ "/blog/bread-circuses/": {
+  "h1": [
+   "Bread and Circuses"
+  ],
+  "list_footer": "Feb. 14, 2019 by Olivia Ava",
+  "tags": []
+ },
+ "/blog/desserts-benefits/": {
+  "h1": [
+   "Desserts with Benefits"
+  ],
+  "list_footer": "Feb. 24, 2019 by Olivia Ava",
+  "tags": []
+ },
+ "/blog/icelandic-baking/": {
+  "h1": [
+   "The Great Icelandic Baking Show"
+  ],
+  "list_footer": "March 21, 2019 by Lightnin' Hopkins",
+  "tags": []
+ },
+ "/blog/joy-baking-soda/": {
+  "h1": [
+   "The Joy of (Baking) Soda"
+  ],
+  "list_footer": "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+  "tags": []
+ },
+ "/blog/sliced-bread/": {
+  "h1": [
+   "The Greatest Thing Since Sliced Bread"
+  ],
+  "list_footer": "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+  "tags": []
+ },
+ "/blog/wild-yeast/": {
+  "h1": [
+   "Tracking Wild Yeast"
+  ],
+  "list_footer": "Jan. 12, 2019 by Roberta Johnson",
+  "tags": []
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "hrefs": [
+  "/locations/akranes/",
+  "/locations/hofn/",
+  "/locations/london/",
+  "/locations/new-york/",
+  "/locations/reykjavik/",
+  "/locations/wellington/"
+ ],
+ "index": [],
+ "pages": {
+  "/locations/akranes/": {
+   "address": "Skagabraut 43, 300 Akranes, Iceland",
+   "h1": "Akranes",
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "Sorry, this location is currently closed",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  },
+  "/locations/hofn/": {
+   "address": "Hafnarbraut, 780 Höfn í Hornafirði, Iceland",
+   "h1": "Höfn",
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "Sorry, this location is currently closed",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  },
+  "/locations/london/": {
+   "address": "Klettsvegi 1, 870 Vík, Iceland",
+   "h1": "Vik",
+   "hours": [
+    "MON : 6 a.m. - 8 p.m.",
+    "TUES : 5 a.m. - 9 p.m.",
+    "WED : 8 a.m. - 6 p.m.",
+    "THUR : 7 a.m. - 7 p.m.",
+    "FRI : Closed",
+    "SAT : 7 a.m. - 7 p.m.",
+    "SUN : 9 a.m. - noon"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "This location is currently open",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  },
+  "/locations/new-york/": {
+   "address": "Hof 2, Lækjarhús, 785 Öræfi, Iceland",
+   "h1": "Hof",
+   "hours": [
+    "MON : 8 a.m. - 6 p.m.",
+    "TUES : 8 a.m. - 8 p.m.",
+    "WED : 8 a.m. - 8 p.m.",
+    "THUR : 8 a.m. - 5 p.m.",
+    "FRI : 8 a.m. - 5 p.m.",
+    "SAT : Closed",
+    "SUN : Closed"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "Sorry, this location is currently closed",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  },
+  "/locations/reykjavik/": {
+   "address": "Laugavegur 36, 101 Reykjavík, Iceland",
+   "h1": "Reykjavik",
+   "hours": [
+    "MON : 9 a.m. - 6 p.m.",
+    "TUES : 9 a.m. - 8 p.m.",
+    "WED : 6 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 10 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 9 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "Sorry, this location is currently closed",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  },
+  "/locations/wellington/": {
+   "address": "Eyravegur, 800 Selfoss, Iceland",
+   "h1": "Selfoss",
+   "hours": [
+    "MON : 8 a.m. - 6 p.m.",
+    "TUES : Closed",
+    "WED : 9 a.m. - 6 p.m.",
+    "THUR : 9 a.m. - 6 p.m.",
+    "FRI : 9 a.m. - 6 p.m.",
+    "SAT : 7 a.m. - 1 p.m.",
+    "SUN : Closed"
+   ],
+   "open_state": {
+    "mon_noon": "This location is currently open",
+    "sun_noon": "Sorry, this location is currently closed",
+    "tue_late": "Sorry, this location is currently closed",
+    "wed_early": "Sorry, this location is currently closed"
+   }
+  }
+ }
+}

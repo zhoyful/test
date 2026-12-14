@@ -1,0 +1,129 @@
+{
+ "detail": {
+  "/breads/anadama-bread/": {
+   "Origin": "United States (New England)",
+   "Type": "Yeast bread",
+   "h1": "Anadama"
+  },
+  "/breads/anpan/": {
+   "Origin": "Japan",
+   "Type": "Sweet bun",
+   "h1": "Anpan"
+  },
+  "/breads/appam-hoppers/": {
+   "Origin": "India (Kerala) Sri Lanka",
+   "Type": "Varies widely",
+   "h1": "Appam"
+  },
+  "/breads/arepa/": {
+   "Origin": "South America (Northern)",
+   "Type": "Cornbread",
+   "h1": "Arepa"
+  },
+  "/breads/bagel/": {
+   "Origin": "Polish/Ashkenazi Jewish",
+   "Type": "Yeast bread",
+   "h1": "Bagel"
+  },
+  "/breads/baguette-french-stick-french-bread/": {
+   "Origin": "France",
+   "Type": "Yeast bread",
+   "h1": "Baguette"
+  },
+  "/breads/bammy/": {
+   "Origin": "Jamaica",
+   "Type": "Flatbread",
+   "h1": "Bammy"
+  },
+  "/breads/bazin/": {
+   "Origin": "Libya",
+   "Type": "Unleavened bread",
+   "h1": "Bazin"
+  },
+  "/breads/bhakri/": {
+   "Origin": "India Pakistan",
+   "Type": "Unleavened Flatbread",
+   "h1": "Bhakri"
+  },
+  "/breads/black-bread/": {
+   "Origin": "Scandinavia",
+   "Type": "Rye bread",
+   "h1": "Black bread"
+  },
+  "/breads/bolani/": {
+   "Origin": "Afghanistan",
+   "Type": "Flatbread",
+   "h1": "Bolani"
+  }
+ },
+ "index_pages": [
+  [
+   {
+    "Origin": "Afghanistan",
+    "Type": "Flatbread",
+    "href": "/breads/bolani/",
+    "title": "Bolani"
+   },
+   {
+    "Origin": "Scandinavia",
+    "Type": "Rye bread",
+    "href": "/breads/black-bread/",
+    "title": "Black bread"
+   },
+   {
+    "Origin": "India Pakistan",
+    "Type": "Unleavened Flatbread",
+    "href": "/breads/bhakri/",
+    "title": "Bhakri"
+   },
+   {
+    "Origin": "Libya",
+    "Type": "Unleavened bread",
+    "href": "/breads/bazin/",
+    "title": "Bazin"
+   },
+   {
+    "Origin": "Jamaica",
+    "Type": "Flatbread",
+    "href": "/breads/bammy/",
+    "title": "Bammy"
+   },
+   {
+    "Origin": "France",
+    "Type": "Yeast bread",
+    "href": "/breads/baguette-french-stick-french-bread/",
+    "title": "Baguette"
+   },
+   {
+    "Origin": "Polish/Ashkenazi Jewish",
+    "Type": "Yeast bread",
+    "href": "/breads/bagel/",
+    "title": "Bagel"
+   },
+   {
+    "Origin": "South America (Northern)",
+    "Type": "Cornbread",
+    "href": "/breads/arepa/",
+    "title": "Arepa"
+   },
+   {
+    "Origin": "India (Kerala) Sri Lanka",
+    "Type": "Varies widely",
+    "href": "/breads/appam-hoppers/",
+    "title": "Appam"
+   },
+   {
+    "Origin": "Japan",
+    "Type": "Sweet bun",
+    "href": "/breads/anpan/",
+    "title": "Anpan"
+   },
+   {
+    "Origin": "United States (New England)",
+    "Type": "Yeast bread",
+    "href": "/breads/anadama-bread/",
+    "title": "Anadama"
+   }
+  ]
+ ]
+}

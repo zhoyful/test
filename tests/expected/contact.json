@@ -1,0 +1,49 @@
+{
+ "fields": [
+  [
+   "input",
+   "subject",
+   "text",
+   true
+  ],
+  [
+   "input",
+   "your_name",
+   "text",
+   true
+  ],
+  [
+   "input",
+   "your_email",
+   "email",
+   true
+  ],
+  [
+   "select",
+   "purpose",
+   null,
+   false
+  ],
+  [
+   "textarea",
+   "body",
+   null,
+   true
+  ]
+ ],
+ "h1": [
+  "Contact Us"
+ ],
+ "invalid": {
+  "status": 200,
+  "still_form": true,
+  "submissions": 0
+ },
+ "valid": {
+  "mails": 1,
+  "no_form": true,
+  "status": 200,
+  "submissions_added": 1,
+  "thanks": "Thanks! We've received your message and will get back to you shortly."
+ }
+}

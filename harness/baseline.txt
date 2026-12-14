@@ -1,0 +1,1 @@
+baseline: 18 tests, original .venv (Python 3.10.22 / Wagtail 2.16.3 / Django 4.0.10), 2026-12-14

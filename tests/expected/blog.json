@@ -1,0 +1,106 @@
+{
+ "tag_pages": {
+  "/blog/tags/baking": {
+   "titles": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "viewing": "baking"
+  },
+  "/blog/tags/dessert": {
+   "titles": [
+    "Desserts with Benefits"
+   ],
+   "viewing": "dessert"
+  },
+  "/blog/tags/fermentation": {
+   "titles": [
+    "Tracking Wild Yeast",
+    "The Great Icelandic Baking Show"
+   ],
+   "viewing": "fermentation"
+  },
+  "/blog/tags/fire": {
+   "titles": [
+    "Bread and Circuses"
+   ],
+   "viewing": "fire"
+  },
+  "/blog/tags/grain": {
+   "titles": [
+    "The Great Icelandic Baking Show",
+    "The Joy of (Baking) Soda"
+   ],
+   "viewing": "grain"
+  },
+  "/blog/tags/sandwich": {
+   "titles": [
+    "The Greatest Thing Since Sliced Bread"
+   ],
+   "viewing": "sandwich"
+  },
+  "/blog/tags/soda": {
+   "titles": [
+    "The Joy of (Baking) Soda"
+   ],
+   "viewing": "soda"
+  },
+  "/blog/tags/yeast": {
+   "titles": [
+    "Tracking Wild Yeast",
+    "Bread and Circuses",
+    "The Joy of (Baking) Soda"
+   ],
+   "viewing": "yeast"
+  }
+ },
+ "tags": [
+  [
+   "baking",
+   "/blog/tags/baking"
+  ],
+  [
+   "dessert",
+   "/blog/tags/dessert"
+  ],
+  [
+   "fermentation",
+   "/blog/tags/fermentation"
+  ],
+  [
+   "fire",
+   "/blog/tags/fire"
+  ],
+  [
+   "grain",
+   "/blog/tags/grain"
+  ],
+  [
+   "sandwich",
+   "/blog/tags/sandwich"
+  ],
+  [
+   "soda",
+   "/blog/tags/soda"
+  ],
+  [
+   "yeast",
+   "/blog/tags/yeast"
+  ]
+ ],
+ "titles": [
+  "The Great Icelandic Baking Show",
+  "Desserts with Benefits",
+  "Bread and Circuses",
+  "The Joy of (Baking) Soda",
+  "The Greatest Thing Since Sliced Bread",
+  "Tracking Wild Yeast"
+ ],
+ "unknown_tag": {
+  "location": "/blog/",
+  "status": 302
+ },
+ "unknown_tag_messages": [
+  "There are no blog posts tagged with \"nonexistent\"",
+  "There are no blog posts tagged with \"nonexistent\""
+ ]
+}
